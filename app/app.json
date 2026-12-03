@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "ColorFit1 人因色彩與臉型",
+    "slug": "colorfit1-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F6F4EF",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "ColorFit1 需要使用相機以進行臉型比例對位與膚色分析（影像僅於本機處理，不會上傳）。",
+        "NSPhotoLibraryUsageDescription": "ColorFit1 需要存取相簿以選擇正面人像進行臉型與色彩人因分析。"
+      }
+    },
+    "android": {
+      "permissions": ["CAMERA"]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "允許 ColorFit1 使用相機進行臉型與膚色人因量測。"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "允許 ColorFit1 選取照片進行臉型比例與色彩人因分析。"
+        }
+      ]
+    ]
+  }
+}
